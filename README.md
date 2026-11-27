@@ -132,3 +132,27 @@ Four demo passengers: an Urdu-speaking first-time traveller, a Hindi-speaking fa
 | ![Help and agent handheld](assets/proto-3-help-agent.png) | ![Boarding pass](assets/proto-4-boarding-pass.png) |
 
 *Built with Base44. Concept prototype, not connected to any airline system.*
+
+## 12. Business case: is it worth it?
+**All numbers below are my own assumptions, not airline data.** They show how I would size the value; Release 1 replaces them with real figures.
+
+**Assumptions:** 8,000 kiosk sessions a day in one terminal; 50% need an agent today; each assist takes an agent about 2.5 minutes; an agent hour costs about AED 60 all-in; the full build (releases 1-3) costs about AED 2 million.
+
+| | Today | After release 3 (target) |
+|---|---|---|
+| Sessions needing an agent | 4,000 a day (50%) | 2,400 a day (30%) |
+| Agent time spent on kiosk help | about 167 hours a day | about 100 hours a day |
+| **Agent time freed** | | **about 67 hours a day, about 8 full 8-hour shifts** |
+
+| Value | Per year (estimate) | How |
+|---|---|---|
+| Agent time freed | about AED 1.5 million | 67 h × 365 days × AED 60. Agents move to counters and peak queues; no one loses a job |
+| Extra sales at the kiosk | about AED 0.9 million | 1,600 more passengers a day finish at the kiosk and see paid extras (better seat, extra bag weight); if 2% buy at about AED 75 |
+| **Total** | **about AED 2.4 million** | |
+| **Payback** | **about 10 months** | AED 2 million build ÷ AED 2.4 million a year |
+
+**If I'm too optimistic:** if agent help drops by only 20% instead of 40%, the yearly value halves to about AED 1.2 million and the build still pays back in under 2 years.
+
+**Value that isn't in the money figure:** shorter counter queues at peak, fewer passengers reaching the counter after check-in closes, and a better experience for the passengers who struggle most.
+
+**What would change the decision:** if the Release 1 dashboard shows far fewer kiosk sessions or far fewer assists than I assumed, I would stop after Release 2 (the cheaper, high-value steps) and drop the AI camera pilot.
