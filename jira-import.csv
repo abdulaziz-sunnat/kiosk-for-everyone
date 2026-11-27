@@ -1,0 +1,37 @@
+Issue Id,Issue Type,Summary,Description,Parent Id,Labels,Story Points,Priority
+E1,Epic,Completion dashboard by step and language,WSJF 7.0. Release 1.,,Release-1,,
+E2,Epic,Smart help button + agent handheld view,WSJF 7.0. Release 1.,,Release-1,,
+E3,Epic,Automatic language + missing top languages,WSJF 6.0. Release 1.,,Release-1,,
+E4,Epic,Picture-first screens for the 3 hardest steps,WSJF 5.8. Release 2.,,Release-2,,
+E5,Epic,Stuck detection from touch behaviour,WSJF 4.2. Release 2.,,Release-2,,
+E6,Epic,Practice video in the app,WSJF 4.0. Release 2.,,Release-2,,
+E7,Epic,Optional voice guidance,WSJF 2.2. Release 3.,,Release-3,,
+E8,Epic,Picture-first for all remaining steps,WSJF 1.75. Release 3.,,Release-3,,
+E9,Epic,AI camera guidance (pilot),WSJF 0.8. Release 3.,,Release-3,,
+S1,Story,Big picture steps for passengers who can't read English,"As an older passenger who can't read English, I want each step shown as a big picture, so that I can check in without reading.
+
+Done when: The passport scan, bag count and bag tag steps work with icons only; 8 of 10 test users who don't read English finish those steps alone.",E4,Release-2,5,Highest
+S2,Story,Switch to my language after passport scan,"As a passenger, I want the kiosk to switch to my language after my passport scan, so that I don't have to find the language button.
+
+Done when: Language suggested within 1 second of the scan; change with one tap; English choice always visible.",E3,Release-1,3,High
+S3,Story,One help button that brings an agent,"As a stuck passenger, I want to press one help button and see that an agent is coming, so that I don't leave for the counter queue.
+
+Done when: Nearest agent gets an alert with kiosk number and current step; passenger sees 'help is coming' with an estimated wait.",E2,Release-1,3,Highest
+S4,Story,Agent view of stuck kiosks,"As a kiosk-area agent, I want to see which kiosks have stuck passengers and why, so that I can help the right person first.
+
+Done when: Handheld shows a live list sorted by waiting time, with the stuck step for each kiosk.",E2,Release-1,3,High
+S5,Story,Kiosk notices when I'm stuck,"As a passenger who is stuck, I want the kiosk to notice and show me what to do, so that I don't have to ask.
+
+Done when: After 20 seconds without progress, or 3 backward steps, an animation of the correct action plays.",E5,Release-2,5,Medium
+S6,Story,Choose bags by tapping suitcase pictures,"As a passenger with bags, I want to choose the number of bags by tapping suitcase pictures, so that I don't misunderstand bag questions.
+
+Done when: Bag count chosen from 0-5 suitcase icons; allowance shown as pictures (fits / too heavy).",E4,Release-2,3,High
+S7,Story,Completion data by step and language,"As a product owner, I want completion data by step and by language, so that we fix the biggest drop-offs first.
+
+Done when: Dashboard shows completion rate, drop-off step and assist rate per language, updated daily.",E1,Release-1,3,Highest
+S8,Story,Kiosk video in my language before I fly,"As a passenger, I want a short video in my language before I fly, so that I know the kiosk steps before I arrive.
+
+Done when: App shows the video 24 hours before departure to passengers who haven't checked in online.",E6,Release-2,2,Low
+S9,Story,"Camera checks actions, never records me","As a privacy-conscious passenger, I want to know the camera only checks my actions and doesn't record me, so that I'm comfortable using it.
+
+Done when: Clear icon notice shown; no video stored; no face recognition; data protection team sign-off.",E9,Release-3,5,Medium
