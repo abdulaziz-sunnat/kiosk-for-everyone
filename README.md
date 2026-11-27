@@ -3,6 +3,10 @@
 **Author:** Abdulaziz Sunnatillaev, former Customer Service Agent, Emirates Group ground handling (Sep 2025 - Sep 2026)
 **Type:** product owner case study, written as a personal portfolio piece. All numbers are my own estimates from the check-in counters, not Emirates data.
 
+![Clickable prototype: an Urdu-speaking passenger checks in, fixes an overweight bag and calls an agent](assets/kiosk-demo.gif)
+
+*Clickable prototype of the solution (details in section 11). Concept work only: not affiliated with or endorsed by Emirates; all passengers and flights are made up.*
+
 ## 1. The problem
 From what I saw on shift at DXB Terminal 3, roughly **half to 60% of passengers who start at the self check-in kiosk need an agent to finish.** The passengers who finish alone are mostly fluent English speakers who are comfortable with technology.
 
@@ -108,3 +112,23 @@ WSJF = (business value + time criticality + risk reduction) / job size. Scores u
 The user stories are set up in a Jira Scrum project, grouped under one epic per feature, with story points, priorities and the Release 1 sprint started.
 
 ![Jira backlog: Release 1 sprint and backlog](assets/jira-backlog.jpg)
+
+## 11. Clickable prototype
+I built a clickable prototype to test the flow before writing any requirements for developers. It covers user stories 1-7:
+
+- **Picture-first screens (story 1):** passport, bags, scale, seat and tag are big pictures with a few words; a green tick moves on.
+- **Automatic language (story 2):** after the passport scan the kiosk suggests the passenger's language (Urdu for a Pakistani passport) and switches to right-to-left.
+- **Help button and agent handheld (stories 3 and 4):** one tap shows "help is coming"; the agent's handheld lists the kiosk, the step and the language, sorted by waiting time.
+- **Stuck detection (story 5):** after 10 seconds with no progress, a pointing hand shows the right button and the agent gets a "stuck" alert.
+- **Bags as pictures (story 6):** an overweight bag (27 kg) shows "too heavy" and how to fix it, instead of sending the passenger to the queue.
+- **Session log (story 7):** every step, help request and the final "finished without help" result is logged, the data behind the completion dashboard.
+
+Four demo passengers: an Urdu-speaking first-time traveller, a Hindi-speaking family traveller, an Arabic-speaking older passenger and an English-speaking frequent flyer with no bags (who gets through fastest).
+
+| Language suggested from the passport | Overweight bag, with the fix shown |
+|---|---|
+| ![Language screen](assets/proto-1-language.png) | ![Too heavy screen](assets/proto-2-too-heavy.png) |
+| **Help pressed: alert on the agent handheld** | **Boarding pass and belt number** |
+| ![Help and agent handheld](assets/proto-3-help-agent.png) | ![Boarding pass](assets/proto-4-boarding-pass.png) |
+
+*Built with Base44. Concept prototype, not connected to any airline system.*
